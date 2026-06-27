@@ -28,3 +28,10 @@ sessions.md
 
 # ignore claude
 CLAUDE.md
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
